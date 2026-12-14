@@ -1,9 +1,9 @@
 === Kindly ===
 Contributors: internick2017
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: full-site-editing, block-patterns, accessibility-ready, translation-ready, custom-colors, blog, news, one-column, two-columns
@@ -56,6 +56,9 @@ Bundled resources and their licenses:
 OFL 1.1: https://openfontlicense.org/open-font-license-official-text/
 
 == Changelog ==
+
+= 1.0.3 =
+* Tested up to WordPress 7.2.
 
 = 1.0.2 =
 * Tested up to WordPress 7.1.
